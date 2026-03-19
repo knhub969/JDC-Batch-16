@@ -46,6 +46,4 @@ public class Licences {
 		Car,Train,Plane;
 	}
 
-	@OneToOne(mappedBy = "licences")
-	private Driver driver;
 }

@@ -47,9 +47,7 @@ public class Driver {
 		MALE,FEMALE;
 	}
 	
-	@OneToOne
-	@JoinColumn(nullable = false)
-	private Licences licences;
+
 	
 
 }
